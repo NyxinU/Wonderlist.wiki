@@ -8,3 +8,5 @@ Welcome to the Fullstack_Project wiki!
 <https://github.com/NyxinU/Treat_Yourself/wiki/State-Shape>
 ### Routes
 <https://github.com/NyxinU/Treat_Yourself/wiki/Routes>
+### Schema
+<https://github.com/NyxinU/Treat_Yourself/wiki/Schema>
