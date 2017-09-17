@@ -1,10 +1,10 @@
 Welcome to the Fullstack_Project wiki!
 
 ### Wireframe
-<https://github.com/NyxinU/Fullstack_Project/blob/master/remember_the_milk_clone_wireframe.pdf>
+<https://github.com/NyxinU/Treat_Yourself/blob/master/remember_the_milk_clone.pdf>
 ### MVP
-<https://github.com/NyxinU/Fullstack_Project/wiki/MVP-List>
+<https://github.com/NyxinU/Treat_Yourself/wiki/MVP-List>
 ### State Shape
-<https://github.com/NyxinU/Fullstack_Project/wiki/State-Shape>
+<https://github.com/NyxinU/Treat_Yourself/wiki/State-Shape>
 ### Routes
-<https://github.com/NyxinU/Fullstack_Project/wiki/Routes>
+<https://github.com/NyxinU/Treat_Yourself/wiki/Routes>
