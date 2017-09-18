@@ -12,11 +12,11 @@
 
 
 ### Tasks
-* Get /api/lists - returns all tasks for that user 
-* Get /api/lists/:id - returns task
-* POST /api/lists - creates a task
-* PATCH /api/lists/:id - edit a task
-* DELETE /api/lists/:id - remove a task
+* Get /api/tasks - returns all tasks for that user 
+* Get /api/tasks/:id - returns task
+* POST /api/tasks - creates a task
+* PATCH /api/tasks/:id - edit a task
+* DELETE /api/tasks/:id - remove a task
 
 ### Notes
 * Get /api/tasks/notes - returns all notes for that task
