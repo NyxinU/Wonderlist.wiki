@@ -6,9 +6,9 @@
 
 * Get /api/lists - returns all lists for that user 
 * Get /api/lists/:id - returns list
-* POST /api/lists - creates a chirp
-* PATCH /api/lists/:id - edit a chirp
-* DELETE /api/lists/:id - remove a chirp   
+* POST /api/lists - creates a list
+* PATCH /api/lists/:id - edit a list
+* DELETE /api/lists/:id - remove a list   
 
 
 ### Tasks
