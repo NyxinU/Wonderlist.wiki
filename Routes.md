@@ -4,8 +4,8 @@
 
 ### Lists   
 
-* Get /api/lists - returns all lists for that user 
-* Get /api/lists/:id - returns list
+* `GET /api/lists` - returns all lists for that user 
+* `GET /api/lists/:id` - returns list
 * POST /api/lists - creates a list
 * PATCH /api/lists/:id - edit a list
 * DELETE /api/lists/:id - remove a list   
@@ -19,7 +19,7 @@
 * DELETE /api/tasks/:id - remove a task
 
 ### Notes
-* Get /api/tasks/notes - returns all notes for that task
+* Get /api/tasks/:task_id/notes - returns all notes for that task
 * POST /api/notes - creates a note
 * PATCH /api/notes/:id - edit a note
 * DELETE /api/notes/:id - remove a note
@@ -30,17 +30,18 @@
 * POST /api/users - sign up
 
 ### Sessions 
-* POST /api/session/:id - login 
+* POST /api/session/ - login 
+* `DELETE /api/session/` - logout
 
 ## Frontend Routes
 
-* / - homescreen
+* `/` - homescreen
 * /login
 * /signup
 * /list/all - all task
 * /list/today - task due today
 * /list/tommorrow - task due tommorrow
-* /list/this week - task due this week
+* /list/this-week - task due this week
 * /list/trash - task in trash
 * /list/:id/completed - task completed in that list
 * /list/:id - custom list
