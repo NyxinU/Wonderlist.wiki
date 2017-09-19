@@ -55,17 +55,6 @@
     }
     allIds : ["note1"]
   },
-  users : {
-    byId : {
-      "user1" : {
-        id: "user1"
-        username: "username1"
-        firstName: "firstname1"
-        lastName: "lastName1"
-      }
-    }
-    allIds : ["user1"]
-  }
 }
 
 ```
