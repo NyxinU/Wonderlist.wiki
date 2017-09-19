@@ -30,15 +30,12 @@
 | id             | integer   | not null, primary key  |
 | title          | string    | not null               |
 | list_id        | integer   | not null               |
-| author_id      | integer   | not null,indexed,foreign key|
 | due            | datetime  | not null               |
 | reward         | string    |                        |
 | completed      | boolean   | not null               |
 | created_at     | datetime  | not null               |
 | updated_at     | datetime  | not null               |
 * list_id references lists
-* author_id references users
-  * do I actually need an author id?
 
 ## notes
 
