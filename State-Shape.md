@@ -1,4 +1,5 @@
 ``` javascript
+entities: {
 {
   lists : {
     byId : {
@@ -55,6 +56,7 @@
     }
     allIds : ["note1"]
   },
+}
 }
 
 ```
