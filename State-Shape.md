@@ -63,5 +63,11 @@ errors: {
     listForm: ["List title cannot be blank"],
     notesForm: ["Notes body cannot be blank"]
   },
+session: {
+    currentUser: {
+      id: 57,
+      username: "blue_hawk",
+    }
+  }
 }
 ```
