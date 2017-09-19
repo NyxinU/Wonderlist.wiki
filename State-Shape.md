@@ -58,5 +58,5 @@ entities: {
   },
 }
 }
-
+error slice of state, return and array of errors
 ```
