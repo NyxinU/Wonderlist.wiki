@@ -26,16 +26,16 @@
 
 ### Users
 
-* GET /api/users/:id` - return user info 
-* POST /api/users` - sign up
+* `GET /api/users/:id` - return user info 
+* `POST /api/users` - sign up
 
 ### Sessions 
-* POST /api/session/` - login 
+* `POST /api/session/` - login 
 * `DELETE /api/session/` - logout
 
 ## Frontend Routes
 
-* `/` - homescreen`
+* `/` - homescreen
 * `/login`
 * `/signup`
 * `/list/all` - all task
