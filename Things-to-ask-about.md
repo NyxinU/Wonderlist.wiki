@@ -1,6 +1,3 @@
-- Component Hierarchy
-  * did not know how to do at all 
-- State Shape & Routes
-  * not sure if set up correctly
-  * am I missing anything?
+ * Would nest lists,notes and tasks` under an entities slice of state?
+ * how to do component hierarchy?
  ### what else should I add?
