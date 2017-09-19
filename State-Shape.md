@@ -1,6 +1,6 @@
 ``` javascript
-entities: {
 {
+entities: {
   lists : {
     byId : {
       "list1" : {
@@ -57,6 +57,11 @@ entities: {
     allIds : ["note1"]
   },
 }
+errors: {
+    login: ["Incorrect username/password combination"],
+    taskForm: ["Task title cannot be blank"],
+    listForm: ["List title cannot be blank"],
+    notesForm: ["Notes body cannot be blank"]
+  },
 }
-error slice of state, return and array of errors
 ```
