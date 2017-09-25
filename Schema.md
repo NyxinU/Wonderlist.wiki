@@ -37,13 +37,3 @@
 | updated_at     | datetime  | not null               |
 * list_id references lists
 
-## notes
-
-| column name    | data type |        details         |
-| ---------------| --------- | ---------------------- |
-| id             | integer   | not null, primary key  |
-| task_id        | integer   | not null               |
-| body           | string    | not null, indexed      |
-| created_at     | datetime  | not null               |
-| updated_at     | datetime  | not null               |
-* task_id references tasks
