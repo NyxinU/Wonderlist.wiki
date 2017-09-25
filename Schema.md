@@ -16,7 +16,7 @@
 | column name    | data type |        details         |
 | ---------------| --------- | ---------------------- |
 | id             | integer   | not null, primary key  |
-| title          | string    | not null, indexed      |
+| title          | string    | not null,       |
 | author_id      | integer   | not null,indexed,foreign key|
 | created_at     | datetime  | not null               |
 | updated_at     | datetime  | not null               |
@@ -29,8 +29,8 @@
 | ---------------| --------- | ---------------------- |
 | id             | integer   | not null, primary key  |
 | title          | string    | not null               |
-| list_id        | integer   | not null               |
-| due            | datetime  | not null               |
+| list_id        | integer   |                |
+| due            | date  |               |
 | reward         | string    |                        |
 | completed      | boolean   | not null               |
 | created_at     | datetime  | not null               |
