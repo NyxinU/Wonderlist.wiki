@@ -18,12 +18,6 @@
 * `PATCH /api/tasks/:id` - edit a task
 * `DELETE /api/tasks/:id` - remove a task
 
-### Notes
-* `GET /api/tasks/:task_id/notes` - returns all notes for that task
-* `POST /api/notes` - creates a note
-* `PATCH /api/notes/:id` - edit a note
-* `DELETE /api/notes/:id` - remove a note
-
 ### Users
 
 * `GET /api/users/:id` - return user info 
